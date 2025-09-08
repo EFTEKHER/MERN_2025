@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+  </head>
+  <body>
+    
+    <button type="button" class="btn btn-light rounded-circle p-10 float-end mt-2" onclick="darkbuttontowhite()">🌙</button>
+    <h1>Hello, world!</h1>
+    <!-- Bootstrap JS -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your custom JS -->
+    <script>
+      function darkbuttontowhite() {
+        if (document.documentElement.getAttribute('data-bs-theme') === 'dark') {
+          document.documentElement.setAttribute('data-bs-theme', 'light');
+           document.querySelector('.btn-dark').classList.remove('btn-dark');
+          document.querySelector('.btn-dark').classList.add('btn-light');
+          
+        } else {
+          document.documentElement.setAttribute('data-bs-theme', 'dark');
+         
+
+          document.querySelector('.btn-light').classList.remove('btn-light');
+          document.querySelector('.btn-light').classList.add('btn-dark');
+        }
+        
+      }
+    </script>
+  </body>
+</html>
